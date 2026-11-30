@@ -2,3 +2,9 @@
 // ...existing code...
 # Ignore Solution folder at repo root
 /Solution/
+
+# Dependencies and credentials
+node_modules/
+.env
+.env.*
+!.env.example
